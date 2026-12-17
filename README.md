@@ -1,12 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=120&section=header&text=Shreyansh%20Srivastava&fontColor=ffffff&fontSize=34&fontAlignY=38" width="100%" alt="Shreyansh Srivastava"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=Front-End+Developer+%7C+React.js+%7C+JavaScript;B.Tech+CSE+(AI+%26+ML)+%C2%B7+CAS%2C+AKTU;Crafting+cinematic%2C+responsive+interfaces)](https://github.com/Srivastava-Shreyansh)
+<img src="./assets/header.svg" width="100%" alt="Shreyansh Srivastava"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srivastava-shreyansh72)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreyansh.deepti2007@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.shreyanshsrivastava.live)
+
 
 </div>
 
@@ -36,10 +35,11 @@ Computer Science undergraduate (AI & ML) building polished React interfaces, fro
 
 ## 🏆 Recognition
 
-🥉 2nd Runners-Up, **Yukti Sankalp Ideathon 2026**, NIT Delhi · 🎯 Grand Finale Shortlist, **Scaler × Wispr Flow** · 🤖 Rank **#950 of 4,448**, **HackerRank Orchestrate** (Dec 2026), up from #3241 in (Oct 2026) · 🏁 Finalist, **TechFest 5.0**, NPGC, Lucknow
+🥉 2nd Runners-Up, **Yukti Sankalp Ideathon 2026**, NIT Delhi · 🎯 Grand Finale Shortlist, **Scaler × Wispr Flow** · 🤖 Rank **#950 of 4,400+**, **HackerRank Orchestrate** (Dec 2026), up from #3241 of 4000+ in (Oct 2026) · 🏁 Finalist, **TechFest 5.0**, NPGC, Lucknow
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=60&section=footer" width="100%" alt=""/>
+<img src="./assets/footer.svg" width="100%" alt="Shreyansh Srivastava"/>
+
 
 </div>
