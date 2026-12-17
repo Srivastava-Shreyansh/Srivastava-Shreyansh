@@ -11,7 +11,9 @@
 
 ## ⚡ About
 
-Computer Science undergraduate (AI & ML) building polished React interfaces, from API-driven apps to GSAP-animated landing pages. I value clean components, consistency and teamwork, and I am seeking a **front-end internship** to contribute to real-world products.
+**Hello, I'm Shreyansh** 👋 A B.Tech CSE (AI & ML) student and front-end developer who turns ideas into fast, responsive and cinematic interfaces.
+I build with **React, Redux Toolkit and Tailwind CSS**, animate with **GSAP**, and connect interfaces to real-world **APIs**.
+Team player who values clean components, consistency and collaboration.
 
 ## 🛠️ Tech Stack
 
